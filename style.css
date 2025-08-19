@@ -1,0 +1,150 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Header */
+header {
+  background: #0d1b2a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+/* Header wrapper */
+.header-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;       /* space between logos */
+  margin: 15px 0;
+  flex-wrap: wrap; /* ensures mobile responsiveness */
+}
+
+/* Agentblazer block */
+.agentblazer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.club-logo {
+  width: 50px;
+  height: auto;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+header h1 .sub {
+  font-size: 1.2rem;
+  font-weight: normal;
+  font-style: italic;
+  margin-left: 4px;
+}
+
+/* Anurag University logo */
+.uni-logo {
+  width: 120px;
+  height: auto;
+}
+
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+nav a:hover, nav a.active {
+  color: #ffcc00;
+}
+
+/* Main Content */
+main {
+  padding: 20px;
+  text-align: center;
+}
+.intro {
+  margin-bottom: 20px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #ffcc00;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn:hover {
+  background: #ffaa00;
+}
+.image img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+/* Grid for About Page */
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+form input, form textarea, form button {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+form button {
+  background: #0d1b2a;
+  color: white;
+  cursor: pointer;
+}
+form button:hover {
+  background: #ffcc00;
+  color: black;
+}
+
+/* Footer */
+footer {
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
